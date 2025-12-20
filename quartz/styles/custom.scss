@@ -2,27 +2,34 @@
 
 // put your custom CSS here!
 /* reading mode */
-.markdown-preview-view p {
-	text-align: justify;
-	text-justify: inter-word;	
+/* Căn đều văn bản cho toàn bộ các đoạn văn trong bài viết */
+p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto; /* Tự động gạch nối từ nếu cần để tránh khoảng trắng quá lớn */
 }
 
-/* source view and live preview */
-.markdown-source-view.mod-cm6 .cm-line {
-	text-align: justify;
-	text-justify: inter-word;	
-}
-
+/* Giữ nguyên phần xử lý ảnh của bạn, phần này Quartz vẫn hiểu được */
 img[alt*="center"] {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 img[alt*="right"] {
-    float:right;
-    clear:right;
-    margin-left: 1rem;
-    margin-bottom: 2px;
-    margin-top: 2px;
+  float: right;
+  clear: right;
+  margin-left: 1rem;
+  margin-bottom: 2px;
+  margin-top: 2px;
+}
+
+:root {
+  --bodyFont: "Times New Roman", Times, serif;
+  --headerFont: "Times New Roman", Times, serif;
+  --codeFont: "Courier New", Courier, monospace; /* Tùy chọn cho code */
+}
+
+body {
+  font-family: var(--bodyFont);
 }
