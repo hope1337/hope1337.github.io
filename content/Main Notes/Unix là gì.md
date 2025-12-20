@@ -4,20 +4,21 @@ Trong quá trình tìm hiểu về [[Linux]], mình có thấy người ta nhắ
 
 Quay về thập niên 1960, máy tính khi ấy không phải là thứ chúng ta thường hay được thấy ngày nay. chúng đơn thuần chỉ là những cỗ máy dùng để tính toán không hơn không kém: không giao diện người dùng, chỉ đơn giản là một cái máy dùng để chạy code mà thôi. 
 
-Hơn nữa khi ấy giá của những cỗ máy này đắt kinh khủng khiếp, lấy ví dụ về [PDP-7](https://gunkies.org/wiki/PDP-7) một "minicomputer" được cho là có giá thành rẻ thì vào thời điểm đó cũng có giá 72 nghìn đô! 
-![[375px-Pdp7-oslo-2005.jpeg]]
+Hơn nữa khi ấy giá của những cỗ máy này đắt kinh khủng khiếp, lấy ví dụ về [PDP-7](https://gunkies.org/wiki/PDP-7) một "minicomputer" được cho là có giá thành rẻ thì vào thời đixểm đó cũng có giá 72 nghìn đô! 
+
+![[375px-Pdp7-oslo-2005.jpeg | center]]
 *PDP-7 được xem là cheap và powerful vào thời điểm được ra mắt*
 
 Do tính đắt đỏ ấy mà người ta phải tận dụng nguồn tài nguyên này từng chút một. Các lập trình viên khi ấy không được trực tiếp ngồi trên máy mà gõ code rồi run đâu các bạn, họ viết mã lệnh lên giấy, chuyển sang những tấm thẻ đục lỗ gọi là *punched cards*, như kiểu mã hóa code thành một ngôn ngữ vậy, và đưa xấp thẻ đó cho một người vận hành máy tính (operator). Sau khi lập trình xong thì code không được thực thi ngay mà các cards này phải được **sắp xếp theo đúng trình tự** và được đưa vào một máy đọc để chuyển các lỗ này thành code thực thi trên máy tính. Và tất nhiên quá trình này rất tốn thời gian, dễ xảy ra sai sót. Thử tưởng tượng trong lúc vác đống cards đi run mà bạn lỡ làm rớt và chúng lộn xộn lên xem? Hay bạn tối đó, vừa code xong thì sáng hôm sau khi đợi cả trăm code của các đồng nghiệp khác run xong thì tới lượt bạn nhận được tin tức là: code của anh thiếu một dấu chấm phẩy! Cảm giác sẽ như thế nào nhỉ? Khó tả lắm:D.
 
-![[woman-and-ibm-cards.jpg]]
+![[woman-and-ibm-cards.jpg | center]]
 *Người phụ nữ bên cạnh 62,500 chiếc punched cards chỉ để lưu trữ instruction cho một chương trình nặng chỉ 5MB, [nguồn](https://craigball.net/2019/04/20/storage-media-long-past-herman-hollerith/)*
 
 ## 2. 1964 - 1969: Dự án MULTICS
 
 Vào năm 1964, nhận thấy được những khó khăn tồn tại ở thời điểm đó, một nhóm các nhà khoa học tại Bell Labs của AT&T, Viện Công nghệ Massachusetts (MIT) và General Electric (GE) đã tập hợp với nhau và khởi động dự án **Multiplexed Information and Computing Service** (Multics) mang tầm nhìn to lớn: tạo ra một tiện ích **time-sharing, multi-user**, giúp người dùng có thể dùng terminal mà code trực tiếp trực tiếp trên thiết bị của họ, sau đó gửi thông tin để tính toán trên máy tính, chia sẻ tài nguyên với nhau thay vì phải code bằng đống punched cards kia. Nhóm phát triển dự án này dựa trên máy GE-635 mainframe được tài trợ bởi GE với mục đích phát triển sản phẩm phần mềm thương mại cho họ.
 
-![[ge635-2x.jpg]]
+![[ge635-2x.jpg | center]]
 *[GE-635 mainframe](https://www.multicians.org/ge635.html)*
 
 Nói qua một chút về các tổ chức này:
@@ -60,7 +61,7 @@ Hàm ý ở đây rất rõ ràng: UNIX từ chối sự phức tạp của Mult
 
 Vào đầu thập niên 1970, DEC giới thiệu dòng máy **PDP-11**. Đây là dòng máy tính thành công rực rỡ với kiến trúc 16-bit. Mặc dù trước đó đã nhiều lần đề xuất Nhóm nghiên cứu UNIX tại Bell Labs đã thuyết phục ban lãnh đạo mua máy PDP-11 với lời hứa tạo ra một hệ thống soạn thảo văn bản để phục vụ bộ phận bằng sáng chế (Patent Department) của công ty.
 
-![[Pdp-11-40.jpg]]
+![[Pdp-11-40.jpg | center]]
 [PDP-11](https://en.wikipedia.org/wiki/PDP-11)
 
 Tuy nhiên, việc chuyển hệ điều hành từ PDP-7 sang PDP-11 đặt ra một vấn đề nan giải: **Viết lại mã nguồn**. Thời đó, hệ điều hành được viết bằng hợp ngữ (Assembly Language) đặc thù cho từng loại vi xử lý. Mỗi khi đổi máy, toàn bộ hệ điều hành phải viết lại từ con số không. Điều này khiến phần mềm bị trói chặt vào phần cứng.   
@@ -130,7 +131,7 @@ Cuộc chiến không chỉ diễn ra ở tầng nhân (Kernel) mà còn lan san
 - **OpenLook:** Do Sun và AT&T phát triển. Có thiết kế thanh thoát, nút bấm bo tròn.
 - **Motif:** Do OSF phát triển. Có thiết kế khối nổi 3D, mô phỏng giao diện của Microsoft Windows và IBM OS/2.   
 - 
-![[Unix_timeline.en.svg.png]]
+![[Unix_timeline.en.svg.png | center]]
 [UNIX wars](https://en.wikipedia.org/wiki/Unix_wars)
 
 Lập trình viên bị kẹt ở giữa. Viết ứng dụng cho Motif thì khó chạy trên OpenLook và ngược lại. Sự phân mảnh API (Application Programming Interface) khiến việc phát triển phần mềm trên UNIX trở nên đắt đỏ và rủi ro.
