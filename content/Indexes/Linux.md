@@ -1,2 +1,2 @@
-[[UNIX là gì test]]
+[[UNIX là gì]]
 [[GNU là gì]]
