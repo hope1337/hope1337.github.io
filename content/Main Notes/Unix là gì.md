@@ -158,7 +158,6 @@ Ngược lại với sự ảm đạm của phe độc quyền, nhánh UNIX phá
 - **Trạng thái: phổ biến rộng rãi.** Thay vì cố gắng bán những chiếc hộp phần mềm đắt tiền, nhánh này đã len lỏi vào hạ tầng của thế giới số theo hai cách:
     
     - **Thành công rực rỡ trên thị trường tiêu dùng (Case Study: Apple):** Đây là ví dụ điển hình nhất cho sự thắng thế của kiến trúc UNIX. Apple đã khôn ngoan sử dụng nhân **Darwin** (một sự kết hợp giữa vi nhân Mach và BSD UNIX) để làm nền tảng cho macOS và iOS . Hàng tỷ người dùng iPhone và MacBook ngày nay đang tận hưởng sự ổn định và bảo mật của UNIX BSD dưới lớp giao diện bóng bẩy, chứng minh rằng UNIX hoàn toàn có thể thân thiện và thương mại hóa thành công .
-    
     - **Trở thành xương sống của Internet (Hệ sinh thái Mở):** Ở tầng hạ tầng, các công cụ của dự án GNU và các nguyên lý cốt lõi của UNIX (như `chroot`, namespaces) đã tiến hóa thành công nghệ **Container** và **Điện toán đám mây (Cloud Computing)** . Gần như mọi giao dịch web, mọi dịch vụ streaming bạn sử dụng đều đang chạy trên nền tảng tư tưởng mà nhánh Tự do này đã dày công xây dựng.
 
 
