@@ -37,12 +37,18 @@ Tuy nhiên do quá tham vọng, dự án đã trở nên cực kì phức tạp.
 Tuy vậy, vẫn còn đó một nhóm các nhà khoa học tại Bell Labs tiếp tục làm việc với dự án này (code bằng multics xong thì ai mà lại muốn quay về đống thẻ đục lỗ kia đúng không:D). Một trong những giai thoại thú vị nhất và mang tính biểu tượng nhất về nguồn gốc của UNIX là việc nó không bắt đầu như một dự án hệ điều hành nghiêm túc, mà bắt nguồn từ nhu cầu chơi game. Ken Thompson đã viết một trò chơi tên là "Space Travel" mô phỏng chuyển động của các hành tinh trong hệ mặt trời. Trò chơi này ban đầu chạy trên máy mainframe GE-635 (sử dụng hệ điều hành GECOS), nhưng chi phí chạy máy quá đắt (khoảng 75 USD cho mỗi lần chơi) và hiệu năng điều khiển con tàu rất giật cục.
 
 ![[Pasted image 20251221002413.png]]
+[5 nhà khoa học tại Bell Labs](https://www.youtube.com/watch?v=HADp3emVABg&t=302s)
 
 Thompson tìm thấy một chiếc máy tính minicomputer PDP-7 cũ kỹ, ít được sử dụng tại Bell Labs. Chiếc máy này có cấu hình cực kỳ khiêm tốn: bộ nhớ chỉ khoảng 8K từ (18-bit words). Để chơi được Space Travel trên PDP-7, Thompson không chỉ phải viết lại trò chơi mà còn phải viết các công cụ hỗ trợ để quản lý phần cứng, hiển thị đồ họa và xử lý tệp tin. Chính những công cụ hỗ trợ này đã trở thành hạt nhân của UNIX. Việc buộc phải làm việc trên một chiếc máy tính yếu như PDP-7 đã định hình triết lý thiết kế của UNIX: **Sự tinh giản tối đa**. Không có tài nguyên cho sự phức tạp của Multics, mọi thứ phải nhỏ gọn, hiệu quả và trực diện.
 
-Trong suốt mùa hè năm 1969, khi vợ và con đi vắng, Ken Thompson đã dành toàn bộ thời gian để phát triển nền tảng này. Ông xây dựng một hệ thống tệp tin (File System), một bộ lập lịch tiến trình (Process Scheduler) và một trình thông dịch lệnh (Shell).   
+Trong suốt mùa hè năm 1969, tận dụng lúc vợ con đi vắng, Ken Thompson đã dành trọn vẹn thời gian để viết nên "hệ sinh thái" cho chiếc PDP-7 này. Ông nhận ra rằng những công cụ ông đang viết không chỉ phục vụ cho trò chơi, mà chính là nền móng của một hệ điều hành đa năng. Chỉ trong vài tuần, ba thành phần cốt lõi đã ra đời:
 
-Cái tên **UNIX** (ban đầu là Unics) được đề xuất bởi Peter Neumann hoặc Brian Kernighan (tùy theo nguồn), như một cách chơi chữ đối lập với Multics:
+1. **Hệ thống tệp tin (File System):** Để lưu trữ dữ liệu.
+2. **Bộ lập lịch tiến trình (Process Scheduler):** Để điều khiển tác vụ.
+3. **Trình thông dịch lệnh (Shell):** Để tương tác với máy.
+
+Khi ba mảnh ghép này kết hợp lại, một hệ điều hành mới chính thức hình thành. Ban đầu nó chưa có tên, nhưng chính sự nhỏ gọn và khả năng hoạt động độc lập trên phần cứng yếu đã bắt đầu cho sự ra đời của một huyền thoại: **UNIX**. Cái tên **UNIX** (ban đầu là Unics) được đề xuất bởi Peter Neumann hoặc Brian Kernighan (tùy theo nguồn), như một cách chơi chữ đối lập với Multics:
+
 - **Multics:** Multiplexed Information and Computing Service (Dịch vụ Thông tin và Tính toán Đa luồng).
 - **Unics:** Uniplexed Information and Computing Service (Dịch vụ Thông tin và Tính toán Đơn luồng).
 
@@ -69,9 +75,7 @@ Dennis Ritchie đã cải tiến ngôn ngữ B để tạo ra ngôn ngữ **C**
 - **Byte Addressing:** PDP-11 là một trong những máy tính đầu tiên hỗ trợ đánh địa chỉ theo byte (thay vì theo từ - word). Điều này dẫn đến sự ra đời của kiểu dữ liệu `char` trong C và khả năng xử lý chuỗi ký tự linh hoạt.   
 - **Auto-increment/decrement:** PDP-11 có chế độ địa chỉ phần cứng cho phép tự động tăng hoặc giảm con trỏ khi truy cập mảng. Điều này là nguồn gốc của các toán tử `++` và `--` nổi tiếng trong C. Ritchie đã thiết kế C để tận dụng tối đa các lệnh máy này, giúp mã C chạy nhanh gần bằng Assembly.   
 
-### 4.2. Viết lại Nhân UNIX bằng C (1973)
-
-Năm 1973 đánh dấu một bước ngoặt: Thompson và Ritchie quyết định viết lại toàn bộ nhân (kernel) của UNIX bằng ngôn ngữ C. Vào thời điểm đó, đây là một ý tưởng điên rồ vì người ta tin rằng hệ điều hành phải được viết bằng Assembly để đảm bảo hiệu năng.   
+Dễ dàng nhận thấy sự ra đời của C là một bước tiến quan trọng. Nếu chúng ta nhìn từ góc nhìn hiện đại, việc tồn tại một "trung gian" có thể port code chạy trên bất kì hệ máy nào thực sự là một công cụ rất mạnh. Do đó không nghi ngờ gì khi vào năm 1973, Thompson và Ritchie quyết định viết lại toàn bộ nhân (kernel) của UNIX bằng ngôn ngữ C. Vào thời điểm đó, đây là một ý tưởng điên rồ vì người ta tin rằng hệ điều hành phải được viết bằng Assembly để đảm bảo hiệu năng.   
 
 **Kết quả:** UNIX trở thành hệ điều hành **di động (portable)** đầu tiên trên thế giới. Giờ đây, để đưa UNIX sang một máy tính mới, người ta chỉ cần viết trình biên dịch C cho máy đó và biên dịch lại mã nguồn UNIX (với một số chỉnh sửa nhỏ ở tầng thấp). Sự phụ thuộc vào phần cứng đã bị phá vỡ. Nếu không có bước đi này, UNIX có lẽ đã chết cùng với dòng máy PDP-11 (có port được qua máy khác đâu mà sống :D).
 
@@ -163,8 +167,7 @@ Ngược lại với sự ảm đạm của phe độc quyền, nhánh UNIX phá
 
 > Tại sao các sản phẩm mã nguồn mở lại gánh cả thế giới phần mềm còng lưng?
 
-Đơn giản là vì sức mạnh của cộng đồng các dev là quá lớn. Các tập đoàn rất có thể rất giàu, rất mạnh, nhưng lúc nào cũng sẽ tốn rất nhiều tiền để đầu tư, phát triển. Và nếu có một đối thủ đối đầu thì càng ngày các tiêu chuẩn sẽ lại càng trái ngược nhau, gây trở ngại rất lớn cho tiến trình phát triển chung. 
-
+Đơn giản là vì sức mạnh của cộng đồng các devs là quá lớn. Các tập đoàn rất có thể rất giàu, rất mạnh, nhưng lúc nào cũng sẽ tốn rất nhiều tiền để đầu tư, phát triển. Và nếu có một đối thủ đối đầu thì càng ngày các tiêu chuẩn sẽ lại càng trái ngược nhau, gây trở ngại rất lớn cho tiến trình phát triển chung. 
 
 Qua những câu chuyện, giai thoại bên trên, mình rất quý trọng công sức của tất cả mọi người trước đó đã chung tay lại với nhau xây dựng nên thế giới công nghệ như ngày hôm nay mà mình được sống. Mình sinh ra quá trễ để khám phá thế giới, quá sớm để khám phá vũ trụ, nhưng có lẽ lại đúng lúc để được đắm chìm và dành trọn tình yêu cho máy tính và những vẻ đẹp ẩn sau nó mà chắc sẽ có nhiều người tin rằng nó nhạt nhẽo và phức tạp.
 
