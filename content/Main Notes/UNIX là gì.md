@@ -167,7 +167,7 @@ Ngược lại với sự ảm đạm của phe độc quyền, nhánh UNIX phá
 
 > Tại sao các sản phẩm mã nguồn mở lại gánh cả thế giới phần mềm còng lưng?
 
-Đơn giản là vì sức mạnh của cộng đồng các devs là quá lớn. Các tập đoàn rất có thể rất giàu, rất mạnh, nhưng lúc nào cũng sẽ tốn rất nhiều tiền để đầu tư, phát triển. Và nếu có một đối thủ đối đầu thì càng ngày các tiêu chuẩn sẽ lại càng trái ngược nhau, gây trở ngại rất lớn cho tiến trình phát triển chung. 
+Đơn giản là vì sức mạnh của cộng đồng các devs là quá lớn. Các tập đoàn có thể rất giàu, rất mạnh, nhưng lúc nào cũng sẽ tốn rất nhiều tiền để đầu tư, phát triển và vì vậy họ sẽ có xu hướng chỉ muốn bảo vệ lợi ích của họ. Và nếu có một đối thủ đối đầu thì càng ngày các tiêu chuẩn sẽ lại càng trái ngược nhau, gây trở ngại rất lớn cho tiến trình phát triển chung. 
 
 Qua những câu chuyện, giai thoại bên trên, mình rất quý trọng công sức của tất cả mọi người trước đó đã chung tay lại với nhau xây dựng nên thế giới công nghệ như ngày hôm nay mà mình được sống. Mình sinh ra quá trễ để khám phá thế giới, quá sớm để khám phá vũ trụ, nhưng có lẽ lại đúng lúc để được đắm chìm và dành trọn tình yêu cho máy tính và những vẻ đẹp ẩn sau nó mà chắc sẽ có nhiều người tin rằng nó nhạt nhẽo và phức tạp.
 
