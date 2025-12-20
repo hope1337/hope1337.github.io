@@ -2,7 +2,7 @@ Trong quá trình tìm hiểu về [[Linux]], mình có thấy người ta nhắ
 
 ## 1. Bối cảnh
 
-Quay về thập niên 1960, máy tính khi ấy không phải là thứ chúng ta thường hay được thấy ngày nay. chúng đơn thuần chỉ là những cỗ máy dùng để tính toán không hơn không kém: không giao diện người dùng, chỉ đơn giản là một cái máy dùng để chạy code mà thôi. 
+Quay về thập niên 1960, máy tính khi ấy không phải là thứ chúng ta thường hay được thấy ngày nay, chúng đơn thuần chỉ là những cỗ máy dùng để tính toán không hơn không kém: không giao diện người dùng, không hệ điều hành xịn xò, chỉ đơn giản là một cái máy dùng để chạy code mà thôi. 
 
 Hơn nữa khi ấy giá của những cỗ máy này đắt kinh khủng khiếp, lấy ví dụ về [PDP-7](https://gunkies.org/wiki/PDP-7) một "minicomputer" được cho là có giá thành rẻ thì vào thời đixểm đó cũng có giá 72 nghìn đô! 
 
