@@ -130,7 +130,7 @@ Cuộc chiến không chỉ diễn ra ở tầng nhân (Kernel) mà còn lan san
 
 - **OpenLook:** Do Sun và AT&T phát triển. Có thiết kế thanh thoát, nút bấm bo tròn.
 - **Motif:** Do OSF phát triển. Có thiết kế khối nổi 3D, mô phỏng giao diện của Microsoft Windows và IBM OS/2.   
-- 
+
 ![[Unix_timeline.en.svg.png | center]]
 [UNIX wars](https://en.wikipedia.org/wiki/Unix_wars)
 
@@ -172,4 +172,4 @@ Ngược lại với sự ảm đạm của phe độc quyền, nhánh UNIX phá
 
 Qua những câu chuyện, giai thoại bên trên, mình rất quý trọng công sức của tất cả mọi người trước đó đã chung tay lại với nhau xây dựng nên thế giới công nghệ như ngày hôm nay mà mình được sống. Mình sinh ra quá trễ để khám phá thế giới, quá sớm để khám phá vũ trụ, nhưng có lẽ lại đúng lúc để được đắm chìm và dành trọn tình yêu cho máy tính và những vẻ đẹp ẩn sau nó mà chắc sẽ có nhiều người tin rằng nó nhạt nhẽo và phức tạp.
 
-![[GRJw756bwAANKnz.jpg]]
+![[GRJw756bwAANKnz.jpg | center]]
