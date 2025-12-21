@@ -109,3 +109,8 @@ Môi trường desktop (Desktop Environment, viết tắt là DE) là lớp giao
     - Trình gõ lệnh (GNOME Terminal)
     - Trình cài đặt (Settings)
 
+## 3. Hiện tại và tương lai
+
+GNU đã và vẫn đang là ngọn hải đăng dẫn lối cho tư duy tự do trong phần mềm, nơi người dùng phải được tự do thực thi, nghiên cứu sửa đổi, chia sẻ và đóng góp. GNU GCC và các sản phẩm của dự án cho tới giờ vẫn là một người khổng lồ trong thế giới phần mềm. 
+
+Tương lai, có thể Rust (ngôn ngữ lập trình) sẽ thay thế C++ với vai trò ngôn ngữ lập trình trái tim của linux: kernel, nhưng đó chỉ là sự thay đổi về mặt công cụ. Cộng đồng vẫn tiếp tục gìn giữ và phát triển dựa trên tinh thần của GNU và tiếp tục duy trì vị thế của mình như một pháo đài bất hoại cho tư duy *Free software* của Stallman.

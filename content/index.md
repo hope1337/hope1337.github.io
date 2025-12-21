@@ -4,7 +4,7 @@ title: Chào mừng đến với blog của Mạnh
 Chào mọi người, mình là Nguyễn Đặng Đức Mạnh, hiện đang là sinh viên của University of Information Technology trực thuộc VNU-HCM.
 ## 1. Động lực hình thành
 
-Chào mọi người đã đến với blog của mình, đây là nơi mình sẽ note lại các kiến thức mà mình đã được học trong suốt quá trình tìm tòi, nghiên cứu. Đối với mình, việc viết ra kiến thức và chia sẻ có các lợi ích sau:
+Đây là nơi mình sẽ note lại các kiến thức mà mình đã được học trong suốt quá trình tìm tòi, nghiên cứu. Đối với mình, việc viết ra kiến thức và chia sẻ có các lợi ích sau:
 1. Nó giúp mình "thực hành" một lần nữa những gì mình học, rằng mình đã đọc gì? Ấn tượng điều gì? Mình có thực sự hiểu? Và lúc ngồi viết ra cũng chính là lúc mà mình đang thực sự truy vấn các phần kiến thức đó trong đầu một cách chủ động.
 2. Mình tin rằng việc công khai những hiểu biết cho mọi người xung quanh giúp mình nhận được nhiều hơn các góp ý, đa dạng góc nhìn xung quanh về một vấn đề. Giúp mình điều chỉnh lại những chỗ mình đã hiểu sai cũng như cải thiện hơn trong tương lai.
 3. Mình muốn trở thành một nhà khoa học, một giảng viên, xa hơn nữa là sở hữu một lab riêng để làm những dự án mơ ước. Việc thành lập blog này giúp mình từng bước gây dựng được hình ảnh trong cộng đồng cũng như tạo được nhiều kết nối với những anh chị/ bạn bè/ các em có chung một niềm đam mê, sở thích, hoặc đơn giản là thích kết nối và chia sẻ.

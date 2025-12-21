@@ -1,3 +1,5 @@
 [[UNIX là gì]]
 [[GNU là gì]]
-[[Linux là gì]]
+[[Lược sử Linux kernel]]
+[[Cài đặt Ubuntu song song với Window]]
+
