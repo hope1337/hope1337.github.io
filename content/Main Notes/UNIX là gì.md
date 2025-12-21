@@ -1,4 +1,4 @@
-Trong quá trình tìm hiểu về [[Linux]], mình có thấy người ta nhắc rất nhiều về UNIX. Vậy UNIX là gì? Nó có liên quan gì tới Linux? Cùng mình tìm hiểu nhé.
+rong quá trình tìm hiểu về [[Linux]], mình có thấy người ta nhắc rất nhiều về UNIX. Vậy UNIX là gì? Nó có liên quan gì tới Linux? Cùng mình tìm hiểu nhé.
 
 ## 1. Bối cảnh
 
@@ -35,7 +35,7 @@ Tuy nhiên do quá tham vọng, dự án đã trở nên cực kì phức tạp.
 
 ## 3. 1969-1971: Sự ra đời của UNIX trên PDP-7
 
-Tuy vậy, vẫn còn đó một nhóm các nhà khoa học tại Bell Labs tiếp tục làm việc với dự án này (code bằng multics xong thì ai mà lại muốn quay về đống thẻ đục lỗ kia đúng không:D). Một trong những giai thoại thú vị nhất và mang tính biểu tượng nhất về nguồn gốc của UNIX là việc nó không bắt đầu như một dự án hệ điều hành nghiêm túc, mà bắt nguồn từ nhu cầu chơi game. Ken Thompson đã viết một trò chơi tên là "Space Travel" mô phỏng chuyển động của các hành tinh trong hệ mặt trời. Trò chơi này ban đầu chạy trên máy mainframe GE-635 (sử dụng hệ điều hành GECOS), nhưng chi phí chạy máy quá đắt (khoảng 75 USD cho mỗi lần chơi) và hiệu năng điều khiển con tàu rất giật cục.
+Tuy vậy, vẫn còn đó một nhóm các nhà khoa học tại Bell Labs tiếp tục làm việc với dự án này (sử dụng Multics rồi thì ai mà lại muốn quay về đống thẻ đục lỗ kia đúng không:D). Một trong những giai thoại thú vị nhất và mang tính biểu tượng nhất về nguồn gốc của UNIX là việc nó không bắt đầu như một dự án hệ điều hành nghiêm túc, mà bắt nguồn từ nhu cầu chơi game. Ken Thompson đã viết một trò chơi tên là "Space Travel" mô phỏng chuyển động của các hành tinh trong hệ mặt trời. Trò chơi này ban đầu chạy trên máy mainframe GE-635 (sử dụng hệ điều hành GECOS), nhưng chi phí chạy máy quá đắt (khoảng 75 USD cho mỗi lần chơi) và hiệu năng điều khiển con tàu rất giật cục.
 
 ![[Pasted image 20251221002413.png]]
 [5 nhà khoa học tại Bell Labs](https://www.youtube.com/watch?v=HADp3emVABg&t=302s)
