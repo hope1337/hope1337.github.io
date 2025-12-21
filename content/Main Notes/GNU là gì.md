@@ -7,7 +7,7 @@ Trong đó mỗi khi cài `GCC` và `MinGW`, mình luôn để ý thấy có ti�
 
 Lúc đấy thú thật mình cũng chả hiểu mấy cái này là gì lắm, nhưng cho tới khi lên đại học, hiểu hơn về môi trường, nghịch linux, đọc và xem nhiều tài liệu thì minh mới biết: Chúng đều là những sản phẩm của một dự án mang tên GNU.
 
-## Bối cảnh
+## 1. Bối cảnh
 
 Vào đầu những năm 1970, Phòng thí nghiệm Trí tuệ Nhân tạo (AI Lab) tại Viện Công nghệ Massachusetts (MIT) là thánh địa của tin học thế giới. Có một sinh viên trẻ tên là Richard Stallman gia nhập Lab vào năm 1971, bước vào một cộng đồng mà ông mô tả là có văn hóa chia sẻ mã nguồn "như chia sẻ công thức nấu ăn".
 
@@ -40,7 +40,7 @@ Vào ngày 27 tháng 9 năm 1983, trên các nhóm tin `net.unix-wizards` và�
 
 Để một hệ điều hành hoạt động được, nó không chỉ là một chương trình đơn lẻ mà là một **tập hợp các công cụ**. Richard Stallman và dự án GNU đã phải viết lại từ đầu rất nhiều thành phần để thay thế cho UNIX, một số có thể kể đến như:
 
-1. **GNU Compiler Collection (GCC):** Trình biên dịch (ban đầu là C, về sau được mở rộng ra thành collection)
+1. **GNU Compiler Collection (GCC):** Trình biên dịch (ban đầu chỉ biên dịch cho C, về sau được mở rộng ra thành collection)
 2. **GNU C Library (glibc):** Giao diện lập trình ứng dụng (API) kết nối với hạt nhân.
 3. **GNU Binutils:** Bộ công cụ xử lý tệp nhị phân (assembler, linker).
 4. **GNU Debugger (GDB):** Công cụ kiểm soát và sửa lỗi.
@@ -57,6 +57,55 @@ Cho tới nay, các thành quả của dự án GNU đã góp phần không nh�
 
 
 
-## Các thành phần chính trong GNU
+## 2. Các thành phần chính trong GNU
 
 Trong mục này, chúng ta sẽ đi qua tìm hiểu xem các thành phần chính trong GNU gồm những gì và nó đóng vai trò gì.
+
+### 2.1 GNU Compiler Collection (GNU)
+
+Ban đầu, các trình biên dịch thời đó đều có bản quyền đắt đỏ và bị khóa mã nguồn. Richard Stallman cần một trình biên dịch miễn phí để có thể tạo ra các phần mềm miễn phí khác (khái niệm "bootstrapping" - dùng công cụ để tạo ra công cụ). Ban đầu nó tên là _GNU C Compiler_ (chỉ hỗ trợ C), nhưng sau đó mở rộng quá nhanh nên đổi tên thành _Collection_.
+
+GCC là trái tim của việc phát triển phần mềm mã nguồn mở. Nó dịch mã nguồn (high-level) sang mã máy (low-level). Nó không chỉ dịch mà còn tối ưu hóa mã để chạy nhanh hơn trên từng loại CPU cụ thể.
+
+### 2.2 GNU Core Utilities (coreutils)
+
+Khi sử dụng Unix, người dùng cần các lệnh cơ bản để thao tác như xem file, copy, xóa. Dự án GNU cần viết lại toàn bộ các công cụ này từ đầu để không dính líu đến bản quyền của Unix gốc (vốn thuộc sở hữu của tập đoàn AT&T). Coreutils thực chất là sự sáp nhập của 3 gói cũ: _fileutils_ (quản lý file), _textutils_ (xử lý văn bản), và _shellutils_ (tiện ích shell). Đây là "ngôn ngữ" giao tiếp hàng ngày của quản trị viên hệ thống. Bao gồm các lệnh kinh điển: `ls` (liệt kê), `cp` (copy), `rm` (xóa), `cat` (xem nội dung), `chmod` (phân quyền) (`kill`, `whoami`... và còn rất nhiều nữa), chúng tuân thủ triết lý Unix: "Làm một việc và làm thật tốt". 
+
+### 2.3 GNU Debugger (GDB)
+
+Viết code xong thì chắc chắn sẽ có lỗi (bug). Nếu không có công cụ gỡ lỗi (debugger) mạnh mẽ và tự do, lập trình viên sẽ không thể kiểm soát phần mềm mình viết ra. GDB ra đời để đảm bảo "quyền tự do nghiên cứu cách chương trình hoạt động" – một trong 4 quyền tự do cốt lõi của phần mềm nguồn mở. Nó bao gồm các chức năng:
+- Cho phép dừng chương trình tại một dòng code bất kỳ (breakpoint).
+- Soi từng ô nhớ (memory inspection), xem giá trị biến đang thay đổi thế nào khi chạy.
+- Phân tích "Core dump" (file ghi lại trạng thái khi phần mềm bị crash) để tìm nguyên nhân sập hệ thống.
+
+### 2.4 Bash (Bourne Again Shell)
+
+Unix gốc sử dụng `sh` (được viết bởi Stephen Bourne). Khi dự án GNU cần một shell miễn phí thay thế, Brian Fox đã viết Bash. Tên gọi là một cách chơi chữ: "Bourne Again" (đồng âm với "Born Again" - tái sinh), hàm ý là sự tái sinh của Bourne shell dưới dạng phần mềm tự do. `bassh` đóng vai trò là thông dịch viên giữa người dùng và nhân hệ điều hành (Kernel).
+
+### 2.5 GNU Binutils (Binary Utilities)
+
+Có trình biên dịch (GCC) là chưa đủ. Bạn cần các công cụ để xử lý các file nhị phân (binary) sau khi biên dịch (file .o, file thực thi), do đó Binutils và GCC thường đi đôi với nhau, tạo thành "GNU Toolchain". Một số thành phần chủ yếu:
+- **`ld` (Linker):** Sau khi GCC dịch từng file code lẻ tẻ (.c) thành file đối tượng (.o), `ld` sẽ "khâu" chúng lại với nhau và với các thư viện hệ thống để tạo thành một file chạy được (.exe trên Windows hoặc ELF trên Linux).
+- **`as` (Assembler):** Dịch hợp ngữ (Assembly) sang mã máy.
+- **`strip`, `objdump`:** Giúp giảm dung lượng file hoặc "mổ xẻ" file nhị phân để xem mã assembly bên trong (reverse engineering).
+
+### 2.6 GNU C Library
+
+ Kernel cung cấp các system calls rất thô sơ và phức tạp để thao tác phần cứng, mà muốn code chạy được thì bạn phải gọi system calls liên tục, làm cho việc code trở nên rất nhức đầu. Glibc bọc các system calls này thành các hàm API dễ sử dụng hơn cho lập trình viên (ví dụ: `open`, `read`, `write`, `malloc`, `printf`). Do vậy `glibc` đóng vai trò như một lớp trung gian để giao tiếp với kernel, giúp việc lập trình trở nên dễ dàng hơn
+ 
+### 2.7 Emacs
+
+Emacs là một trình soạn thảo văn bản mã nguồn mở, mạnh mẽ và linh hoạt, được phát triển từ những năm 1970. Nó không chỉ dùng để chỉnh sửa code mà còn có thể mở rộng để làm nhiều việc khác như quản lý file, duyệt web, chơi game, hoặc thậm chí quản lý email. Emacs được viết chủ yếu bằng Lisp, cho phép người dùng tùy chỉnh hầu như mọi thứ qua các script. Người ta nói đùa rằng "Emacs là một hệ điều hành tuyệt vời, chỉ thiếu mỗi cái text editor tốt".
+
+Mình thì thích VSCode hơn vì nó đẹp, trực quan, nhiều plugin. Với cả mình dùng cũng quen rồi:D
+### 2.8 GNU desktop (GNOME)
+
+Môi trường desktop (Desktop Environment, viết tắt là DE) là lớp giao diện đồ họa (GUI) trên hệ điều hành, giúp người dùng tương tác với máy tính một cách trực quan thay vì chỉ dùng lệnh văn bản. Nó bao gồm các yếu tố như:
+- **Trình quản lý cửa sổ (Window Manager):** Chịu trách nhiệm vẽ cái khung cửa sổ, nút phóng to/thu nhỏ, và sắp xếp các cửa sổ chồng lên nhau (Trong GNOME, cái này tên là _Mutter_).
+- **Không gian làm việc (Workspace):** Thanh Taskbar, Menu ứng dụng (nơi bạn bấm nút Start/Activities), hình nền, khay hệ thống (đồng hồ, pin).
+- **Bộ ứng dụng cốt lõi:** Để được gọi là một "Môi trường", nó phải đi kèm sẵn các app "chính chủ" để bạn dùng luôn mà không cần cài thêm, ví dụ:
+    - Trình duyệt file (Files/Nautilus)
+    - Trình xem ảnh (Eye of GNOME)
+    - Trình gõ lệnh (GNOME Terminal)
+    - Trình cài đặt (Settings)
+
