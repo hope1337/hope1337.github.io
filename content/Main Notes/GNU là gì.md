@@ -73,7 +73,7 @@ Khi sử dụng Unix, người dùng cần các lệnh cơ bản để thao tác
 
 ### 2.3 GNU Debugger (GDB)
 
-Viết code xong thì chắc chắn sẽ có lỗi (bug). Nếu không có công cụ gỡ lỗi (debugger) mạnh mẽ và tự do, lập trình viên sẽ không thể kiểm soát phần mềm mình viết ra. GDB ra đời để đảm bảo "quyền tự do nghiên cứu cách chương trình hoạt động" – một trong 4 quyền tự do cốt lõi của phần mềm nguồn mở. Nó bao gồm các chức năng:
+Viết code xong thì chắc chắn sẽ có bug rồi. Nếu không có công cụ gỡ lỗi mạnh mẽ và tự do, lập trình viên sẽ không thể kiểm soát phần mềm mình viết ra. GDB ra đời để đảm bảo "quyền tự do nghiên cứu cách chương trình hoạt động" – một trong 4 quyền tự do cốt lõi của phần mềm nguồn mở. Nó bao gồm các chức năng:
 - Cho phép dừng chương trình tại một dòng code bất kỳ (breakpoint).
 - Soi từng ô nhớ (memory inspection), xem giá trị biến đang thay đổi thế nào khi chạy.
 - Phân tích "Core dump" (file ghi lại trạng thái khi phần mềm bị crash) để tìm nguyên nhân sập hệ thống.
