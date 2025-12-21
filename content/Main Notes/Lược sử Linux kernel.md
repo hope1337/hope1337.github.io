@@ -25,7 +25,7 @@ Trải qua một số phiên bản nữa tính từ lúc bắt đầu ra mắt, 
 
 ## 3. Một số Distro phổ biến
 
-Hiện nay có hàng nghìn Distro khác nhau, một số đã ngừng support từ lâu, một số thì vẫn thịnh vượng và trở thành những cái tên rất quen như Ubuntu, Arch.
+Hiện nay có hàng nghìn Linux Distro khác nhau, một số đã ngừng support từ lâu, một số thì vẫn thịnh vượng và trở thành những cái tên rất quen như Ubuntu, Arch.
 
 ![[Pasted image 20251221215803.png]]
 [Linux Distro](https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg)
