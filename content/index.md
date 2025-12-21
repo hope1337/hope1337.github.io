@@ -1,7 +1,7 @@
 ---
 title: Chào mừng đến với blog của Mạnh
 ---
-
+Chào người, mình là Nguyễn Đặng Đức Mạnh, hiện đang là sinh viên của University of Information Technology trực thuộc VNU-HCM.
 ## 1. Động lực hình thành
 
 Chào mọi người đã đến với blog của mình, đây là nơi mình sẽ note lại các kiến thức mà mình đã được học trong suốt quá trình tìm tòi, nghiên cứu. Đối với mình, việc viết ra kiến thức và chia sẻ có các lợi ích sau:
