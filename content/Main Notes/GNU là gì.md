@@ -73,7 +73,7 @@ Khi sử dụng Unix, người dùng cần các lệnh cơ bản để thao tác
 
 ### 2.3 GNU Debugger (GDB)
 
-Viết code xong thì chắc chắn sẽ có bug rồi. Nếu không có công cụ gỡ lỗi mạnh mẽ và tự do, lập trình viên sẽ không thể kiểm soát phần mềm mình viết ra. GDB ra đời để đảm bảo "quyền tự do nghiên cứu cách chương trình hoạt động" – một trong 4 quyền tự do cốt lõi của phần mềm nguồn mở. Nó bao gồm các chức năng:
+Viết code xong thì chắc chắn sẽ có bug rồi. Nếu không có công cụ gỡ lỗi mạnh mẽ và tự do, lập trình viên sẽ không thể kiểm soát phần mềm mình viết ra. GDB ra đời để đảm bảo "quyền tự do nghiên cứu cách chương trình hoạt động" - một trong 4 quyền tự do cốt lõi của phần mềm nguồn mở. Nó bao gồm các chức năng:
 - Cho phép dừng chương trình tại một dòng code bất kỳ (breakpoint).
 - Soi từng ô nhớ (memory inspection), xem giá trị biến đang thay đổi thế nào khi chạy.
 - Phân tích "Core dump" (file ghi lại trạng thái khi phần mềm bị crash) để tìm nguyên nhân sập hệ thống.
@@ -85,7 +85,7 @@ Unix gốc sử dụng `sh` (được viết bởi Stephen Bourne). Khi dự án
 ### 2.5 GNU Binutils (Binary Utilities)
 
 Có trình biên dịch (GCC) là chưa đủ. Bạn cần các công cụ để xử lý các file nhị phân (binary) sau khi biên dịch (file .o, file thực thi), do đó Binutils và GCC thường đi đôi với nhau, tạo thành "GNU Toolchain". Một số thành phần chủ yếu:
-- **`ld` (Linker):** Sau khi GCC dịch từng file code lẻ tẻ (.c) thành file đối tượng (.o), `ld` sẽ "khâu" chúng lại với nhau và với các thư viện hệ thống để tạo thành một file chạy được (.exe trên Windows hoặc ELF trên Linux).
+- **`ld` (Linker):** Sau khi GCC dịch từng file code lẻ tẻ (.c) thành file đối tượng (.o), `ld` sẽ liên kết chúng lại với nhau và với các thư viện hệ thống để tạo thành một file chạy được (.exe trên Windows hoặc ELF trên Linux).
 - **`as` (Assembler):** Dịch hợp ngữ (Assembly) sang mã máy.
 - **`strip`, `objdump`:** Giúp giảm dung lượng file hoặc "mổ xẻ" file nhị phân để xem mã assembly bên trong (reverse engineering).
 
