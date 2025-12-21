@@ -31,7 +31,7 @@ Tuy vậy, mình không tin tưởng 100% vào những gì AI đưa ra mà có p
 
 Mình đã áp dụng cách làm trên trong suốt một khoảng thời gian dài và nó thực sự giúp mình học được rất nhiều điều mà mình tin rằng rất khó có thể làm được nếu như không có sự trợ giúp từ AI. Mình biết có nhiều ý kiến chỉ trích việc sử dụng AI, mình hiểu và chấp nhận quan điểm của mọi người, tuy vậy chúng ta tranh luận với mục đích cuối cùng là tìm ra giải pháp tốt nhất để áp dụng nó lên bản thân, giúp quá trình học tập suôn sẻ hơn đúng không? Vì vậy sao không thử xem xét, áp dụng ý kiến của nhau vào và đánh giá hiệu quả như thế nào? Chúng là scientist cơ mà:D
 
-Mọi ý kiến, đóng góp, hoặc trao đổi, liên hệ mình xin được phép tiếp nhận tại `hope1337x@gmail.com`, mình sẽ tranh thủ trả lời trong thời gian sớm nhất :3.
+==Mọi ý kiến, đóng góp, hoặc trao đổi, liên hệ mình xin được phép tiếp nhận tại `hope1337x@gmail.com`, mình sẽ tranh thủ trả lời trong thời gian sớm nhất :3==.
 
 *Mình (bên trái) và thầy Hùng dạy mình ở đội tuyển tin cấp 3 (bên phải), lần đầu đi máy bay ra Quảng Nam dự thi tin học trẻ quốc gia:D*
 
